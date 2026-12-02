@@ -66,7 +66,7 @@ Tells Patrol **where** `https://` should be enforced.
 
 **Type:** `bool` · **Default:** `false`
 
-Tells Patrol that your site is on maintenance mode and it should start routing traffic differently. Authorized users will see your site while unauthorized users will see either your offline page or an HTTP response with a custom status code.
+Tells Patrol that your site is on maintenance mode and it should start routing traffic differently. Authorized users will see your site while unauthorized users will see either your offline page or an HTTP response with a custom status code. Control panel requests and the `maintenanceModePageUrl` page itself are always allowed through. Every other front-end request from an unauthorised visitor is redirected, including action requests such as a front-end login form.
 :::
 
 

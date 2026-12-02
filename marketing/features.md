@@ -5,7 +5,7 @@ Patrol handles two pieces of site infrastructure that should be explicit and dep
 <!-- feature-section -->
 ## Maintenance mode
 
-Send public visitors to a project-owned offline page or response while approved users continue to work. Access rules can account for signed-in users, IP addresses, and the routes that must remain reachable.
+Send public visitors to a project-owned offline page or response while your team continues to work. Admins, people with the maintenance bypass permission and approved IP addresses still see the site, and the control panel and the offline page itself stay open to everyone.
 
 <!-- feature-section-end -->
 
