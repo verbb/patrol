@@ -43,5 +43,8 @@
         "handle": "patrol",
         "changelogUrl": "https://raw.githubusercontent.com/verbb/patrol/craft-5/CHANGELOG.md",
         "class": "verbb\\patrol\\Patrol"
+    },
+    "config": {
+        "sort-packages": true
     }
 }
