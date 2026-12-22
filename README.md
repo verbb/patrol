@@ -1,3 +1,6 @@
+> [!NOTE]
+> Patrol won't be available for Craft 6, which has a [maintenance mode](https://github.com/craftcms/cms/pull/19513) built in, but it will continue to be supported on Craft 5.
+
 <p align="center"><img src="https://assets.verbb.io/plugins/patrol/patrol-icon.svg" width="100" height="100" alt="Patrol icon"></p>
 <h1 align="center">Patrol for Craft CMS</h1>
 
