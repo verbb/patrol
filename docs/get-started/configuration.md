@@ -58,6 +58,8 @@ Tells Patrol to force requests to be made over `https://`.
 **Type:** `array` · **Default:** `['/']`
 
 Tells Patrol **where** `https://` should be enforced.
+
+When you turn on `sslRoutingEnabled` in `config/patrol.php`, set this there too. For example, `['/']` enforces `https://` for the whole site. Without it, Patrol has no URLs to redirect unless you've saved some in the control panel.
 :::
 
 
@@ -77,6 +79,8 @@ Tells Patrol that your site is on maintenance mode and it should start routing t
 
 Exact IP addresses that should be allowed (without being logged in) during maintenance. Wildcards and partial-address prefixes are not supported.
 
+If you use `config/patrol.php` and haven't saved Patrol's settings in the control panel, add this to the file too. Without it, the list is empty and the default addresses aren't allowed through.
+
 Patrol uses the direct peer address unless the request came from a concrete proxy IP address or CIDR configured in Craft’s `trustedHosts` setting and the forwarded header is permitted by that proxy entry and Craft’s `ipHeaders` setting. Craft’s default `trustedHosts` value of `any` is not treated as a trusted proxy boundary for maintenance access. Configure the real proxy ranges rather than trusting forwarding headers from every caller.
 :::
 
@@ -86,7 +90,7 @@ Patrol uses the direct peer address unless the request came from a concrete prox
 
 **Type:** `int` · **Default:** `403`
 
-Tells Patrol what kind of `HttpException` to throw if you do not set a `$maintenanceModePageUrl`.
+The HTTP status code to respond with when `maintenanceModePageUrl` is an empty string. Because `maintenanceModePageUrl` defaults to `/offline`, set it to `''` to use this status code instead of redirecting visitors to a page.
 :::
 
 
@@ -132,4 +136,6 @@ Treat each token as a reusable password: generate a different token for each sit
 **Type:** `string` · **Default:** `'/offline'`
 
 The URL of the page shown during maintenance. Set this to the maintenance page you have created for your site.
+
+For a page on the same site, use a root-relative path with a leading slash, such as `/maintenance`. A full URL to the same site causes a redirect loop, so only use one for a page hosted somewhere else.
 :::
