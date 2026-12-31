@@ -421,7 +421,7 @@ class Service extends Component
      *
      * @return array
      */
-    protected function filterOutArrayValues($values = null, Closure $filter = null, bool $preserveKeys = false): array
+    protected function filterOutArrayValues($values = null, ?Closure $filter = null, bool $preserveKeys = false): array
     {
         $data = [];
 
